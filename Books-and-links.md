@@ -1,3 +1,8 @@
+# PAGES
+[Home](https://github.com/ThaZsomiProdzsekt/ZsomiRepo/wiki)
+
+# BOOKS:
+
 Python text processing Cookbook (80 esettanulmány):
 https://www.dropbox.com/s/sfixb0dycrvadjz/Python%20Text%20Processing%20with%20NLTK%202.0%20Cookbook%20%281%29.pdf?dl=0
 
