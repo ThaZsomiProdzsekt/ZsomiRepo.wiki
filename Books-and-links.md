@@ -3,10 +3,10 @@
 
 ### Books
 
-Python text processing Cookbook (80 esettanulmány):
+Python text processing Cookbook (80 case-studies):
 https://www.dropbox.com/s/sfixb0dycrvadjz/Python%20Text%20Processing%20with%20NLTK%202.0%20Cookbook%20%281%29.pdf?dl=0
 
-Neural Network methods with Natural Langauge Processing (ez jónak tűnik a félrehallásokhoz):
+Neural Network methods with Natural Langauge Processing (seems good for the mishearings):
 https://www.dropbox.com/s/txsyb76hu10aq66/Neural%20Network%20Methods%20in%20NLP.pdf?dl=0
 
 Natural Langauge Processing with Python:
