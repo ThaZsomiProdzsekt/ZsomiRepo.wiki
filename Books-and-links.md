@@ -1,6 +1,9 @@
 ## Pages
 [Home](https://github.com/ThaZsomiProdzsekt/ZsomiRepo/wiki)
 
+### Useful course from Stanford
+[Convolutional Neural Networks for Visual Recognition](http://cs231n.stanford.edu/syllabus.html)
+
 ### Books
 
 [Python Text Processing Cookbook (80 case studies)](https://www.dropbox.com/s/sfixb0dycrvadjz/Python%20Text%20Processing%20with%20NLTK%202.0%20Cookbook%20%281%29.pdf?dl=0)
