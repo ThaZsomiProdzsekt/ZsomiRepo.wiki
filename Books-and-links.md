@@ -16,7 +16,7 @@
 [Hands-on Machine Learning jegyzet](https://www.dropbox.com/s/s6dv5o9slxmwtre/ML_KONYV.docx?dl=0)
 
 ### Some basic technology
-
+ - [NLTK (Natural Langauge Processing Toolkit python lib-Anaconda 3-ban benne van-](https://www.nltk.org/)
  - [Expectation maximization (EM)](https://en.wikipedia.org/wiki/Expectation_maximization)
  - [Naive Bayes classifier](https://en.wikipedia.org/wiki/Naive_Bayes_classifier)
  - [tf–idf](https://en.wikipedia.org/wiki/Tf%E2%80%93idf)
